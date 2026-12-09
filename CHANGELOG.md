@@ -23,6 +23,7 @@
 - The editor can format inline code and code blocks in suggestions, comments, and the changelog. Use the Code and Code block buttons, ⌘E, text wrapped in backticks, or three backticks followed by a space. Press Enter on an empty last line to leave a code block. Pasted Markdown and the changelog's Markdown mode turn fenced blocks into code blocks. Links inside code stay as plain text, and changelog posts to Discord and Slack show code in monospace.
 - On the roadmap, people with the Change post status permission can drag a card to another column to change its status. It works like changing the status in the workspace, so followers, chat, webhooks, and linked project cards are told at once. Embedded roadmaps don't allow it.
 - In Settings, Roles, Add icon now opens a picker with your icon library, Upload image, and Remove icon, as it does for links. Upload image adds a PNG, JPEG, or GIF to the icon library and uses it for the role. Before, Add icon opened the file browser straight away, and the uploaded image was then refused, because role icons must come from the icon library.
+- Opening the dashboard, settings, tasks, reports, or changelog for the first time no longer turns the screen blank while the page loads.
 
 ## [1.4.2]
 
